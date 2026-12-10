@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<name>mirek967</name>
+	</maintainer>
+	<use>
+		<flag name="plugin">Build the native Kate plugin for live SCL syntax checking</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">mirek967/kate-scl</remote-id>
+	</upstream>
+</pkgmetadata>
