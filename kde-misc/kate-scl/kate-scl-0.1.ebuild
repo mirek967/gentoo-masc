@@ -5,13 +5,10 @@ EAPI=8
 
 inherit cmake
 
-# No release tag yet: pinned to the commit that is version 0.1.
-KATE_SCL_COMMIT="93713c901324da1a4580d73022f63ce6144fd2553664d84a8064f96e3e20f922"
-
 DESCRIPTION="Siemens SCL support for Kate: highlighting, indentation, formatting, syntax checking"
 HOMEPAGE="https://github.com/mirek967/kate-scl"
-SRC_URI="https://github.com/mirek967/kate-scl/archive/${KATE_SCL_COMMIT}.tar.gz -> ${P}.tar.gz"
-S="${WORKDIR}/kate-scl-${KATE_SCL_COMMIT}"
+SRC_URI="https://github.com/mirek967/kate-scl/archive/refs/tags/${PV}.tar.gz -> ${P}.tar.gz"
+S="${WORKDIR}/${P}"
 KEYWORDS="~amd64"
 
 LICENSE="MIT"

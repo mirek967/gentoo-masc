@@ -17,9 +17,3 @@ Live version from the `main` branch:
     echo "=kde-misc/kate-scl-9999 **" >> /etc/portage/package.accept_keywords/kate-scl
     emerge -av =kde-misc/kate-scl-9999
 
-## Note
-
-`kate-scl-0.1` downloads its sources from GitHub, and its `Manifest` will be
-added once the upstream repository is public. Until then use the live
-`kate-scl-9999` ebuild (it needs access to the upstream repository) or the
-fetch-restricted ebuild shipped in the kate-scl repository.
